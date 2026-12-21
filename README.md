@@ -1,5 +1,8 @@
 # HyperTube Music
 
+> [!WARNING]  
+> There have been reports of user accounts getting temporary suspended (a 10 minute rate-limit) when using HyperTube Music. Our team doesn't have enough free time to maintain the project at this moment, so we do NOT recommend using HTM with your personal account right now.
+
 A truly native YouTube Music client for Linux, Windows and macOS.
 
 <table>
